@@ -1,6 +1,6 @@
 # Menu
 - soep: tomatensoep
 - hoofdgerecht: stoofvlees
-- prijs: 13 euro
+- prijs: 14 euro
 dessert: tiramisu
 drank: water
